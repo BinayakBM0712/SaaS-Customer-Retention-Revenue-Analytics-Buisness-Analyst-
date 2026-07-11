@@ -1,0 +1,4 @@
+segment,total_customers,total_revenue,cumulative_arpu,avg_tenure_months,calculated_clv
+Enterprise,15,706795,47119.0,77.0,47119.0
+Strategic,29,575343,19839.0,69.2,19839.0
+SMB,55,395655,7193.0,68.1,7193.0

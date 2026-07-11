@@ -1,0 +1,35 @@
+================================================================================
+CUSTOMER RETENTION & SUBSCRIPTION ANALYTICS - KEY PERFORMANCE INDICATORS (KPIs)
+================================================================================
+Core Financial Metrics (As of Final Billing Cycle: 2026-06):
+  - Monthly Recurring Revenue (MRR):  $21,811.00
+  - Annual Recurring Revenue (ARR):   $261,732.00
+  - Average Revenue Per User (ARPU):  $245.07 / month
+  - Cumulative Revenue (All Time):   $1,677,793.00
+
+Customer Retention Metrics:
+  - Total Customers (All Time):        99
+  - Active Customers:                 89 (89.9%)
+  - Churned Customers:                10 (10.1%)
+  - Avg Tenure of Churned Users:       8.1 months
+  - Cumulative Customer Lifetime Value (CLV - Avg): $16,947.40
+
+Pareto 80/20 Revenue Concentration Risk:
+  - Top 20% of Spenders (n=20): generated 65.64% of total revenue ($1,101,258.00)
+
+Customer Segment Deep-Dive (Cumulative metrics):
+  - Enterprise: 15 customers | Total Rev: $706,795.00 | Avg CLV: $47,119.67
+  - SMB: 55 customers | Total Rev: $395,655.00 | Avg CLV: $7,193.73
+  - Strategic: 29 customers | Total Rev: $575,343.00 | Avg CLV: $19,839.41
+
+Subscription Plan Distribution:
+  - Basic: 48 subscriptions (48.5%) | Cumulative Revenue: $160,426.00 (9.6%)
+  - Professional: 38 subscriptions (38.4%) | Cumulative Revenue: $525,360.00 (31.3%)
+  - Enterprise: 13 subscriptions (13.1%) | Cumulative Revenue: $992,007.00 (59.1%)
+
+Geographic Revenue Distribution:
+  - Emea: $705,069.00 (42.0%)
+  - Apj: $533,207.00 (31.8%)
+  - Amer: $421,018.00 (25.1%)
+  - Europe: $18,499.00 (1.1%)
+================================================================================

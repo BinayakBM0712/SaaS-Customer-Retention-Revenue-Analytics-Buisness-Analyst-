@@ -1,0 +1,100 @@
+customer_rank,customer_id,customer,segment,total_spent,rev_contribution_pct,cumulative_rev_pct,cumulative_customer_pct
+1,1008,Apple,Strategic,78921,4.7,9.41,1.01
+2,1050,Mitsubishi,Strategic,78921,4.7,9.41,2.02
+3,1014,Boeing,Enterprise,77922,4.64,18.7,3.03
+4,1055,Johnson & Johnson,Enterprise,77922,4.64,18.7,4.04
+5,1101,Banco Santander,Enterprise,76923,4.58,23.28,5.05
+6,1001,Abbott Laboratories,Enterprise,75924,4.53,45.91,6.06
+7,1028,Sony,Strategic,75924,4.53,45.91,7.07
+8,1052,Daimler,SMB,75924,4.53,45.91,8.08
+9,1083,Glencore,Enterprise,75924,4.53,45.91,9.09
+10,1097,Walt Disney,Enterprise,75924,4.53,45.91,10.1
+11,1036,FedEx,Enterprise,74925,4.47,54.84,11.11
+12,1074,Pfizer,Enterprise,74925,4.47,54.84,12.12
+13,1027,Gazprom,Strategic,71928,4.29,59.13,13.13
+14,1029,Anthem,SMB,15721,0.94,61.94,14.14
+15,1034,Exxon Mobil,Enterprise,15721,0.94,61.94,15.15
+16,1089,Nestle,Strategic,15721,0.94,61.94,16.16
+17,1006,Aviva,SMB,15522,0.93,71.19,17.17
+18,1032,Itochu,Strategic,15522,0.93,71.19,18.18
+19,1039,BMW,Enterprise,15522,0.93,71.19,19.19
+20,1058,Pemex,Strategic,15522,0.93,71.19,20.2
+21,1067,Mondelez International,SMB,15522,0.93,71.19,21.21
+22,1070,HSBC Holdings,Strategic,15522,0.93,71.19,22.22
+23,1078,Prudential Financial,Strategic,15522,0.93,71.19,23.23
+24,1091,Panasonic,Strategic,15522,0.93,71.19,24.24
+25,1092,UnitedHealth Group,SMB,15522,0.93,71.19,25.25
+26,1095,Walgreens,Enterprise,15522,0.93,71.19,26.26
+27,1005,American Express,SMB,15323,0.91,76.67,27.27
+28,1010,AT&T,Enterprise,15323,0.91,76.67,28.28
+29,1013,Enel,Strategic,15323,0.91,76.67,29.29
+30,1022,Comcast,SMB,15323,0.91,76.67,30.3
+31,1075,Philip Morris International,Enterprise,15323,0.91,76.67,31.31
+32,1090,United Parcel Service,SMB,15323,0.91,76.67,32.32
+33,1012,Berkshire Hathaway,Strategic,15124,0.9,82.98,33.33
+34,1033,HonHai Precision Industry,Enterprise,15124,0.9,82.98,34.34
+35,1035,Fannie Mae,SMB,15124,0.9,82.98,35.35
+36,1041,General Motors,Strategic,15124,0.9,82.98,36.36
+37,1047,Home Depot,SMB,15124,0.9,82.98,37.37
+38,1073,PepsiCo,Strategic,15124,0.9,82.98,38.38
+39,1088,Tyson Foods,Strategic,15124,0.9,82.98,39.39
+40,1025,Costco Wholesale,SMB,14925,0.89,84.76,40.4
+41,1049,Humana,Strategic,14925,0.89,84.76,41.41
+42,1018,Petrobras,Strategic,14726,0.88,87.39,42.42
+43,1053,Alphabet,SMB,14726,0.88,87.39,43.43
+44,1079,Safeway,Strategic,14726,0.88,87.39,44.44
+45,1082,State Farm Insurance Cos.,Strategic,14527,0.87,88.26,45.45
+46,1085,Target,SMB,14328,0.85,89.11,46.46
+47,1023,China National Petroleum,Strategic,14129,0.84,89.95,47.47
+48,1004,Amazon,SMB,3871,0.23,91.57,48.48
+49,1024,ConocoPhillips,SMB,3871,0.23,91.57,49.49
+50,1026,CVS Health,SMB,3871,0.23,91.57,50.51
+51,1030,Airbus,Enterprise,3871,0.23,91.57,51.52
+52,1068,Morgan Stanley,SMB,3871,0.23,91.57,52.53
+53,1076,Bosch,SMB,3871,0.23,91.57,53.54
+54,1099,Wells Fargo,SMB,3871,0.23,91.57,54.55
+55,1040,General Electric,SMB,3822,0.23,94.07,55.56
+56,1042,Goldman Sachs Group,SMB,3822,0.23,94.07,56.57
+57,1044,Lukoil,SMB,3822,0.23,94.07,57.58
+58,1045,Honda Motor,SMB,3822,0.23,94.07,58.59
+59,1048,Carrefour,Strategic,3822,0.23,94.07,59.6
+60,1057,Kroger,SMB,3822,0.23,94.07,60.61
+61,1060,Lowes,SMB,3822,0.23,94.07,61.62
+62,1062,Engie,SMB,3822,0.23,94.07,62.63
+63,1086,Huawei,Strategic,3822,0.23,94.07,63.64
+64,1094,Verizon Communications,SMB,3822,0.23,94.07,64.65
+65,1098,Nissan Motor,Strategic,3822,0.23,94.07,65.66
+66,1007,AmerisourceBergen,SMB,3773,0.22,95.87,66.67
+67,1017,Chevron,SMB,3773,0.22,95.87,67.68
+68,1021,Coca-Cola,SMB,3773,0.22,95.87,68.69
+69,1051,Intel,SMB,3773,0.22,95.87,69.7
+70,1056,Phillips 66,Strategic,3773,0.22,95.87,70.71
+71,1084,Sysco,SMB,3773,0.22,95.87,71.72
+72,1096,Walmart,SMB,3773,0.22,95.87,72.73
+73,1100,Trafigura Group,SMB,3773,0.22,95.87,73.74
+74,1002,Aetna,SMB,3724,0.22,98.09,74.75
+75,1015,Samsung Electronics,Strategic,3724,0.22,98.09,75.76
+76,1019,Cisco Systems,SMB,3724,0.22,98.09,76.77
+77,1038,Cigna,SMB,3724,0.22,98.09,77.78
+78,1061,Marathon Petroleum,SMB,3724,0.22,98.09,78.79
+79,1065,BNP Paribas,SMB,3724,0.22,98.09,79.8
+80,1071,News Corp.,SMB,3724,0.22,98.09,80.81
+81,1080,Allianz,SMB,3724,0.22,98.09,81.82
+82,1081,Sprint Nextel,SMB,3724,0.22,98.09,82.83
+83,1093,Valero Energy,SMB,3724,0.22,98.09,83.84
+84,1011,Bank of America Corp.,SMB,3626,0.22,98.74,84.85
+85,1054,J.P. Morgan Chase & Co.,SMB,3626,0.22,98.74,85.86
+86,1072,Oracle,SMB,3626,0.22,98.74,86.87
+87,1087,Toyota Motor,SMB,3577,0.21,98.95,87.88
+88,1059,Tesco,Strategic,3528,0.21,99.16,88.89
+89,1066,Microsoft,SMB,3430,0.2,99.37,89.9
+90,1020,Citigroup,SMB,3184,0.19,99.56,90.91
+91,1064,Merck,Strategic,2786,0.17,99.72,91.92
+92,1077,Procter & Gamble,Strategic,1393,0.08,99.81,92.93
+93,1003,Allstate,Strategic,796,0.05,99.85,93.94
+94,1009,Ford Motor,SMB,686,0.04,99.89,94.95
+95,1063,McKesson,SMB,588,0.04,99.93,95.96
+96,1046,Volkswagen,SMB,392,0.02,99.95,96.97
+97,1016,Caterpillar,SMB,343,0.02,99.97,97.98
+98,1031,Royal Dutch Shell,SMB,245,0.01,99.99,98.99
+99,1043,Siemens,SMB,196,0.01,100.0,100.0

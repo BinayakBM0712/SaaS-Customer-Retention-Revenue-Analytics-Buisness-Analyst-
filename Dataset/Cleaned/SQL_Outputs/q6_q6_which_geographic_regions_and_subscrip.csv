@@ -1,0 +1,12 @@
+region,plan,total_customers,recurring_revenue,revenue_share_pct
+Apj,Enterprise,6,457542,27.27
+Emea,Enterprise,5,377622,22.51
+Emea,Professional,17,258700,15.42
+Amer,Professional,15,202582,12.07
+Amer,Enterprise,2,156843,9.35
+Emea,Basic,21,68747,4.1
+Amer,Basic,19,61593,3.67
+Apj,Professional,5,49352,2.94
+Apj,Basic,7,26313,1.57
+Europe,Professional,1,14726,0.88
+Europe,Basic,1,3773,0.22

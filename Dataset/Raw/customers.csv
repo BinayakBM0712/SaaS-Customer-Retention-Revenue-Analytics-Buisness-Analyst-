@@ -1,0 +1,105 @@
+Customer ID,Customer,Contact Name,Segment,Industry,Country,City,Region,Subregion,Email
+1001,Abbott Laboratories,Eric McLean,Enterprise,Healthcare,Australia,Sydney,APJ,ANZ,eric.mclean@example.com
+1002,Aetna,Sophie Vance,SMB,Healthcare,United Kingdom,London,EMEA,UKIR,sophie.vance@example.com
+1003,Allstate,Jonathan Clark,Strategic,Finance,United States,Providence,AMER,NAMER,jonathan.clark@example.com
+1004,Amazon,Rebecca Dickens,SMB,Tech,Mexico,Mexico City,AMER,LATAM,rebecca.dickens@example.com
+1005,American Express,Anthony Sanderson,SMB,Finance,Canada,Toronto,AMER,NAMER,anthony.sanderson@example.com
+1006,Aviva,Nicola Howard,SMB,Finance,United Kingdom,Brighton,EMEA,UKIR,nicola.howard@example.com
+1007,AmerisourceBergen,Angela Parsons,SMB,Healthcare,United States,Newark,AMER,NAMER,angela.parsons@example.com
+1008,Apple,Zoe Avery,Strategic,Tech,United States,Los Angeles,AMER,NAMER,zoe.avery@example.com
+1009,Ford Motor,Joanne Robertson,SMB,Manufacturing,United States,Detroit,AMER,NAMER,joanne.robertson@example.com
+1010,AT&T,Una Hudson,Enterprise,Communications,United States,Raleigh,AMER,NAMER,una.hudson@example.com
+1011,Bank of America Corp.,Harry Brown,SMB,Finance,Philippines,Davao City,APJ,APAC,harry.brown@example.com
+1012,Berkshire Hathaway,James Butler,Strategic,Finance,United States,New York City,AMER,NAMER,james.butler@example.com
+1013,Enel,Jasmine MacDonald,Strategic,Energy,Germany,Leipzig,EMEA,EU-WEST,jasmine.macdonald@example.com
+1014,Boeing,Max Marshall,Enterprise,Manufacturing,United Kingdom,London,EMEA,UKIR,max.marshall@example.com
+1015,Samsung Electronics,Sophie Lewis,Strategic,Tech,Germany,Hanover,EMEA,EU-WEST,sophie.lewis@example.com
+1016,Caterpillar,Pippa Blake,SMB,Manufacturing,Spain,Madrid,EMEA,EU-WEST,pippa.blake@example.com
+1017,Chevron,Nathan Bell,SMB,Energy,Ireland,Dublin,EMEA,UKIR,nathan.bell@example.com
+1018,Petrobras,Sam Alsop,Strategic,Energy,Russia,Yekaterinburg,EMEA,EU-EAST,sam.alsop@example.com
+1019,Cisco Systems,Carl Jackson,SMB,Tech,Sweden,Stockholm,EMEA,NOR,carl.jackson@example.com
+1020,Citigroup,Nathan Young,SMB,Finance,Mexico,Mexico City,AMER,LATAM,nathan.young@example.com
+1021,Coca-Cola,Karen Taylor,SMB,Consumer Products,Japan,Tokyo,APJ,JAPN,karen.taylor@example.com
+1022,Comcast,Dylan Dowd,SMB,Communications,Poland,Warsaw,EMEA,EU-WEST,dylan.dowd@example.com
+1023,China National Petroleum,Isaac Hart,Strategic,Energy,France,Paris,EMEA,EU-WEST,isaac.hart@example.com
+1024,ConocoPhillips,Nicola Pullman,SMB,Energy,United States,New York City,AMER,NAMER,nicola.pullman@example.com
+1025,Costco Wholesale,Luke Bower,SMB,Retail,France,Paris,EMEA,EU-WEST,luke.bower@example.com
+1026,CVS Health,Rose Scott,SMB,Retail,United States,Aurora,AMER,NAMER,rose.scott@example.com
+1027,Gazprom,Jennifer Dowd,Strategic,Energy,South Africa,Cape Town,EMEA,MEA,jennifer.dowd@example.com
+1028,Sony,Gavin Mitchell,Strategic,Tech,Luxembourg,Luxembourg,EMEA,EU-WEST,gavin.mitchell@example.com
+1029,Anthem,Deirdre McDonald,SMB,Healthcare,United States,Columbus,AMER,NAMER,deirdre.mcdonald@example.com
+1030,Airbus,Luke Terry,Enterprise,Manufacturing,Luxembourg,Luxembourg,EMEA,EU-WEST,luke.terry@example.com
+1031,Royal Dutch Shell,Zoe Hodges,SMB,Energy,Germany,Stuttgart,EMEA,EU-WEST,zoe.hodges@example.com
+1032,Itochu,Jessica Buckland,Strategic,Finance,Sweden,Uppsala,EMEA,NOR,jessica.buckland@example.com
+1033,HonHai Precision Industry,Sean Bower,Enterprise,Tech,Canada,Toronto,AMER,NAMER,sean.bower@example.com
+1034,Exxon Mobil,Abigail Langdon,Enterprise,Energy,Israel,Tel Aviv,EMEA,EU-EAST,abigail.langdon@example.com
+1035,Fannie Mae,Alison Davidson,SMB,Finance,Spain,Madrid,EMEA,EU-WEST,alison.davidson@example.com
+1036,FedEx,Samantha Rampling,Enterprise,Transportation,Japan,Tokyo,APJ,JAPN,samantha.rampling@example.com
+1038,Cigna,Vanessa Davidson,SMB,Healthcare,United States,Los Angeles,AMER,NAMER,vanessa.davidson@example.com
+1039,BMW,Madeleine Smith,Enterprise,Manufacturing,Argentina,Córdoba,AMER,LATAM,madeleine.smith@example.com
+1040,General Electric,Joseph Tucker,SMB,Finance,France,Paris,EMEA,EU-WEST,joseph.tucker@example.com
+1041,General Motors,Tim Morrison,Strategic,Manufacturing,France,Paris,EMEA,EU-WEST,tim.morrison@example.com
+1042,Goldman Sachs Group,Molly Rees,SMB,Finance,United Kingdom,London,EMEA,UKIR,
+1043,Siemens,Sam Parsons,SMB,Manufacturing,United States,New York City,AMER,NAMER,sam.parsons@example.com
+1044,Lukoil,Eric Forsyth,SMB,Energy,Finland,Helsinki,EMEA,NOR,eric.forsyth@example.com
+1045,Honda Motor,Anthony Clark,SMB,Manufacturing,Chile,Santiago,AMER,LATAM,anthony.clark@example.com
+1046,Volkswagen,Owen Watson,SMB,Manufacturing,Canada,Toronto,AMER,NAMER,owen.watson@example.com
+1047,Home Depot,Carol Campbell,SMB,Retail,Turkey,Ankara,EMEA,MEA,carol.campbell@example.com
+1048,Carrefour,Melanie Sharp,Strategic,Retail,Costa Rica,San José,AMER,LATAM,melanie.sharp@example.com
+1049,Humana,Diana Ince,Strategic,Healthcare,France,Paris,EMEA,EU-WEST,diana.ince@example.com
+1050,Mitsubishi,Dominic Bell,Strategic,Manufacturing,Australia,Adelaide,APJ,ANZ,dominic.bell@example.com
+1051,Intel,Neil Gill,SMB,Tech,France,Paris,EMEA,EU-WEST,neil.gill@example.com
+1052,Daimler,Sonia Ince,SMB,Transportation,Luxembourg,Luxembourg,EMEA,EU-WEST,sonia.ince@example.com
+1053,Alphabet,Matt Kelly,SMB,Tech,United States,Seattle,AMER,NAMER,matt.kelly@example.com
+1054,J.P. Morgan Chase & Co.,Joanne Carr,SMB,Finance,United States,New York City,AMER,NAMER,joanne.carr@example.com
+1055,Johnson & Johnson,Paul MacDonald,Enterprise,Healthcare,Chile,Puente Alto,AMER,LATAM,paul.macdonald@example.com
+1056,Phillips 66,Deirdre Bailey,Strategic,Energy,United States,New York City,AMER,NAMER,deirdre.bailey@example.com
+1057,Kroger,Angela Davies,SMB,Retail,France,Paris,EMEA,EU-WEST,angela.davies@example.com
+1058,Pemex,Karen Mathis,Strategic,Energy,Australia,Wollongong,APJ,ANZ,karen.mathis@example.com
+1059,Tesco,Joseph Newman,Strategic,Retail,United Kingdom,London,EMEA,UKIR,joseph.newman@example.com
+1060,Lowes,Lucas Mathis,SMB,Retail,Australia,Sydney,APJ,ANZ,lucas.mathis@example.com
+1061,Marathon Petroleum,Wanda Simpson,SMB,Energy,United Kingdom,London,EMEA,UKIR,wanda.simpson@example.com
+1062,Engie,Adrian Hunter,SMB,Energy,Sweden,Stockholm,EMEA,NOR,adrian.hunter@example.com
+1063,McKesson,Jonathan Ferguson,SMB,Consumer Products,Turkey,Istanbul,EMEA,MEA,jonathan.ferguson@example.com
+1064,Merck,Sophie Henderson,Strategic,Healthcare,Australia,Melbourne,APJ,ANZ,
+1065,BNP Paribas,Thomas Hodges,SMB,Finance,United States,New York City,AMER,NAMER,thomas.hodges@example.com
+1066,Microsoft,Adrian Abraham,SMB,Tech,Canada,Toronto,AMER,NAMER,adrian.abraham@example.com
+1067,Mondelez International,Stewart Wilson,SMB,Consumer Products,United States,New York City,AMER,NAMER,stewart.wilson@example.com
+1068,Morgan Stanley,Katherine Dowd,SMB,Finance,Brazil,Salvador,AMER,LATAM,katherine.dowd@example.com
+1070,HSBC Holdings,Dylan Terry,Strategic,Finance,Argentina,Mendoza,AMER,LATAM,dylan.terry@example.com
+1071,News Corp.,Liam Clarkson,SMB,Misc,Japan,Hyogo,APJ,JAPN,liam.clarkson@example.com
+1072,Oracle,Anne Lee,SMB,Tech,South Africa,Cape Town,EMEA,MEA,anne.lee@example.com
+1073,PepsiCo,Molly Rutherford,Strategic,Consumer Products,Brazil,São Paulo,AMER,LATAM,molly.rutherford@example.com
+1074,Pfizer,Emily Morrison,Enterprise,Healthcare,Japan,Saitama,APJ,JAPN,emily.morrison@example.com
+1075,Philip Morris International,Gavin Walsh,Enterprise,Consumer Products,Australia,Sydney,APJ,ANZ,gavin.walsh@example.com
+1076,Bosch,Harry Mills,SMB,Tech,Spain,Madrid,EMEA,EU-WEST,harry.mills@example.com
+1077,Procter & Gamble,Chloe Short,Strategic,Consumer Products,Japan,Aichi,APJ,JAPN,chloe.short@example.com
+1078,Prudential Financial,Luke Mills,Strategic,Finance,United Kingdom,London,EMEA,UKIR,luke.mills@example.com
+1079,Safeway,Molly Mitchell,Strategic,Retail,Germany,Stuttgart,,EU-WEST,molly.mitchell@example.com
+1080,Allianz,Bella Mackenzie,SMB,Finance,United States,New York City,AMER,NAMER,bella.mackenzie@example.com
+1081,Sprint Nextel,Diana Bell,SMB,Communications,Japan,Aichi,APJ,JAPN,diana.bell@example.com
+1082,State Farm Insurance Cos.,Harry Murray,Strategic,Finance,United States,Los Angeles,AMER,NAMER,harry.murray@example.com
+1083,Glencore,Amelia Campbell,Enterprise,Misc,Japan,Tokyo,APJ,JAPN,amelia.campbell@example.com
+1084,Sysco,Pippa Morrison,SMB,Consumer Products,United Kingdom,London,,UKIR,pippa.morrison@example.com
+1085,Target,Trevor Langdon,SMB,Retail,Australia,Sydney,APJ,ANZ,trevor.langdon@example.com
+1086,Huawei,Stephanie Abraham,Strategic,Tech,Japan,Aichi,APJ,JAPN,stephanie.abraham@example.com
+1087,Toyota Motor,Claire Welch,SMB,Manufacturing,Italy,Naples,EMEA,EU,claire.welch@example.com
+1088,Tyson Foods,Julia Ellison,Strategic,Consumer Products,Portugal,Lisboa,EMEA,EU-WEST,julia.ellison@example.com
+1089,Nestle,Carol Ball,Strategic,Consumer Products,Luxembourg,Luxembourg,EMEA,EU-WEST,carol.ball@example.com
+1090,United Parcel Service,Carolyn Murray,SMB,Transportation,South Africa,Johannesburg,EMEA,MEA,carolyn.murray@example.com
+1091,Panasonic,Boris Hunter,Strategic,Tech,United States,New York City,AMER,NAMER,boris.hunter@example.com
+1092,UnitedHealth Group,Alan Graham,SMB,Healthcare,Canada,Vancouver,AMER,NAMER,alan.graham@example.com
+1093,Valero Energy,Jan Watson,SMB,Energy,United States,Los Angeles,AMER,NAMER,jan.watson@example.com
+1094,Verizon Communications,Gordon McLean,SMB,Communications,United States,Los Angeles,AMER,NAMER,gordon.mclean@example.com
+1095,Walgreens,Peter Quinn,Enterprise,Retail,Belgium,Brussels,EMEA,EU-WEST,peter.quinn@example.com
+1096,Walmart,Amy Scott,SMB,Retail,Russia,Moscow,EMEA,EU-EAST,amy.scott@example.com
+1097,Walt Disney,Virginia Carr,Enterprise,Communications,United Kingdom,London,EMEA,UKIR,virginia.carr@example.com
+1098,Nissan Motor,Maria Dyer,Strategic,Transportation,Japan,Tokyo,APJ,JAPN,
+1099,Wells Fargo,Blake Hughes,SMB,Finance,United States,Los Angeles,AMER,NAMER,blake.hughes@example.com
+1100,Trafigura Group,Penelope Peake,SMB,Finance,Luxembourg,Luxembourg,EMEA,EU-WEST,penelope.peake@example.com
+1101,Banco Santander,Jasmine Metcalfe,Enterprise,Finance,Japan,Tokyo,APJ,JAPN,jasmine.metcalfe@example.com
+1043,Siemens,Sam Parsons,SMB,Manufacturing,United States,New York City,AMER,NAMER,sam.parsons@example.com
+1018,Petrobras,Sam Alsop,Strategic,Energy,Russia,Yekaterinburg,EMEA,EU-EAST,sam.alsop@example.com
+1022,Comcast,Dylan Dowd,SMB,Communications,Poland,Warsaw,EMEA,EU-WEST,dylan.dowd@example.com
+1015,Samsung Electronics,Sophie Lewis,Strategic,Tech,Germany,Hanover,EMEA,EU-WEST,sophie.lewis@example.com
+1032,Itochu,Jessica Buckland,Strategic,Finance,Sweden,Uppsala,EMEA,NOR,jessica.buckland@example.com
